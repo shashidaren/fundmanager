@@ -1,9 +1,9 @@
 {
   "version": "1.1.0",
-  "calibrationCycle": 12,
-  "lastCalibratedAt": "2026-12-02T22:30:39.870Z",
+  "calibrationCycle": 13,
+  "lastCalibratedAt": "2026-12-04T01:51:26.823Z",
   "dataSource": "live-yahoo-finance (9 ETFs)",
-  "fxUsdMyr": 4.16,
+  "fxUsdMyr": 4.17,
   "marketRegime": "BALANCED_NORMAL",
   "regimeSummary": "Global stock indexes show healthy long-term compounding potential while Ringgit & USD money-market yields (~3.6%–4.3%) pay solid returns on your safety buffer.",
   "weights": {
