@@ -286,6 +286,28 @@
         "Balanced market regime confirmed (avg equity vol 15.7%, cash yield 3.51%): fine-tuned adaptive weights within optimal steady-state band.",
         "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 87.5/100)."
       ]
+    },
+    {
+      "id": "cal-014",
+      "cycle": 14,
+      "timestamp": "2026-12-07T09:34:53.228Z",
+      "trigger": "cli-auto-calibrate",
+      "dataSource": "live-yahoo-finance (9 ETFs)",
+      "marketRegime": "BALANCED_NORMAL",
+      "fxUsdMyr": 4.16,
+      "portfolioEfficiencyScore": 87.1,
+      "laymanComfortCompliancePct": 100,
+      "weightSnapshot": {
+        "feeEfficiency": 0.31,
+        "riskAdjustedReturn": 0.27,
+        "drawdownProtection": 0.22,
+        "diversificationBreadth": 0.14,
+        "yieldCarry": 0.06
+      },
+      "changesPlainEnglish": [
+        "Balanced market regime confirmed (avg equity vol 15.8%, cash yield 3.48%): fine-tuned adaptive weights within optimal steady-state band.",
+        "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 87.1/100)."
+      ]
     }
   ]
 }
