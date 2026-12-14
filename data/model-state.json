@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "calibrationCycle": 18,
-  "lastCalibratedAt": "2026-12-11T16:11:09.504Z",
+  "calibrationCycle": 19,
+  "lastCalibratedAt": "2026-12-14T15:23:33.346Z",
   "dataSource": "live-yahoo-finance (9 ETFs)",
   "fxUsdMyr": 4.17,
   "marketRegime": "BALANCED_NORMAL",
