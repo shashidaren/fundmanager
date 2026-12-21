@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T06:20:43.626Z",
-  "fxUsdMyr": 4.18,
+  "lastUpdated": "2026-12-21T06:59:30.521Z",
+  "fxUsdMyr": 4.19,
   "dataSourceNote": "Curated baseline reference snapshot (Versa Malaysia fund sheets & US ETF index data); auto-updated on schedule via GitHub Actions calibration.",
   "funds": [
     {
@@ -387,10 +387,10 @@
       "holdingsCount": "500 US blue-chip companies",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.03,
-      "expectedReturn": 3.93,
-      "return1Y": 4.79,
+      "expectedReturn": 4.29,
+      "return1Y": 6.33,
       "return3Y": 12.6,
-      "volatility": 14.18,
+      "volatility": 14,
       "maxDrawdown": -24.5,
       "dividendYield": 1.28,
       "liquidity": "Instant market hours · Fractional shares supported on MY-friendly brokers",
@@ -409,7 +409,7 @@
         -0.32,
         -0.86,
         -3.16,
-        -1.77,
+        -0.32,
         0
       ]
     },
@@ -428,10 +428,10 @@
       "holdingsCount": "3,600+ US companies",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.03,
-      "expectedReturn": 4.26,
-      "return1Y": 5.04,
+      "expectedReturn": 4.6,
+      "return1Y": 6.55,
       "return3Y": 12.1,
-      "volatility": 13.91,
+      "volatility": 13.73,
       "maxDrawdown": -25.4,
       "dividendYield": 1.35,
       "liquidity": "Instant market hours · Fractional shares available",
@@ -450,7 +450,7 @@
         -0.78,
         -0.71,
         -2.82,
-        -1.76,
+        -0.35,
         0
       ]
     },
@@ -469,10 +469,10 @@
       "holdingsCount": "9,500+ companies across 45+ countries",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.06,
-      "expectedReturn": 2.48,
-      "return1Y": 2.65,
+      "expectedReturn": 2.53,
+      "return1Y": 2.79,
       "return3Y": 10.8,
-      "volatility": 13.78,
+      "volatility": 13.76,
       "maxDrawdown": -25.1,
       "dividendYield": 1.85,
       "liquidity": "Instant market hours · Fractional shares available",
@@ -491,7 +491,7 @@
         -1.43,
         -1.6,
         -2.84,
-        -1.91,
+        -1.78,
         0
       ]
     },
@@ -510,10 +510,10 @@
       "holdingsCount": "100 leading innovation & consumer companies",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.15,
-      "expectedReturn": 4.68,
-      "return1Y": 7.72,
+      "expectedReturn": 5.38,
+      "return1Y": 9.37,
       "return3Y": 15.8,
-      "volatility": 24.38,
+      "volatility": 23.88,
       "maxDrawdown": -32.6,
       "dividendYield": 0.6,
       "liquidity": "Instant market hours · Fractional shares available",
@@ -532,8 +532,8 @@
         3.31,
         -6.66,
         -4.74,
-        -2.89,
-        4.5
+        3.03,
+        0
       ]
     },
     {
@@ -551,10 +551,10 @@
       "holdingsCount": "100 cash-generative US businesses",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.06,
-      "expectedReturn": 17.15,
-      "return1Y": 16.68,
+      "expectedReturn": 17.34,
+      "return1Y": 18.41,
       "return3Y": 9.8,
-      "volatility": 16.66,
+      "volatility": 16.19,
       "maxDrawdown": -18.5,
       "dividendYield": 3.45,
       "liquidity": "Instant market hours · Fractional shares available",
@@ -573,7 +573,7 @@
         -6.02,
         9.99,
         -0.95,
-        -4.18,
+        -2.76,
         0
       ]
     },
@@ -592,10 +592,10 @@
       "holdingsCount": "40+ US Government T-Bills",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.09,
-      "expectedReturn": 3.21,
-      "return1Y": 3.28,
+      "expectedReturn": 3.23,
+      "return1Y": 3.33,
       "return3Y": 4.75,
-      "volatility": 0.32,
+      "volatility": 0.31,
       "maxDrawdown": -0.15,
       "dividendYield": 4.3,
       "liquidity": "Instant market hours",
@@ -614,7 +614,7 @@
         0.3,
         0.35,
         0.31,
-        0.19,
+        0.24,
         0
       ]
     },
@@ -633,10 +633,10 @@
       "holdingsCount": "200+ Shariah-compliant US blue-chips",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.45,
-      "expectedReturn": 3.83,
-      "return1Y": 5.31,
+      "expectedReturn": 4.28,
+      "return1Y": 6.8,
       "return3Y": 13.8,
-      "volatility": 19.66,
+      "volatility": 18.3,
       "maxDrawdown": -26.2,
       "dividendYield": 0.8,
       "liquidity": "Instant market hours · Fractional shares available",
@@ -655,8 +655,8 @@
         1.23,
         -1.84,
         -5.79,
-        -5.6,
-        3.87
+        -0.56,
+        0
       ]
     },
     {
@@ -674,10 +674,10 @@
       "holdingsCount": "230+ Shariah-compliant US companies",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.5,
-      "expectedReturn": 3.54,
-      "return1Y": 5.2,
+      "expectedReturn": 4,
+      "return1Y": 6.61,
       "return3Y": 12.9,
-      "volatility": 21.28,
+      "volatility": 19.95,
       "maxDrawdown": -25,
       "dividendYield": 0.85,
       "liquidity": "Instant market hours · Fractional shares available",
@@ -696,8 +696,8 @@
         3.11,
         -4.4,
         -5.66,
-        -5.65,
-        4.16
+        -0.4,
+        0
       ]
     },
     {
@@ -715,7 +715,7 @@
       "holdingsCount": "75+ global investment-grade Sukuk",
       "minInvestmentMyr": 150,
       "expenseRatio": 0.55,
-      "expectedReturn": -1.26,
+      "expectedReturn": -1.31,
       "return1Y": -1.62,
       "return3Y": 4.15,
       "volatility": 4.23,
@@ -737,8 +737,8 @@
         -2.62,
         1.28,
         -0.22,
-        -0.11,
-        -0.17
+        -0.29,
+        0
       ]
     }
   ]
