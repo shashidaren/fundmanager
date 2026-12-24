@@ -2,10 +2,10 @@
 
 > **Auto-Generated Living Source of Truth** — Updated automatically whenever the self-improving calibration engine runs, investor preferences or requirements change, or Git sync executes.
 >
-> - **Last State Sync (UTC):** `2026-12-23T06:56:57.150Z`
+> - **Last State Sync (UTC):** `2026-12-24T07:09:56.173Z`
 > - **Active Git Branch:** `main`
-> - **Model Version:** `v1.1.0` (Calibration Cycle `#26`)
-> - **Market Regime:** `BALANCED_NORMAL` · **Reference FX:** `1 USD = RM 4.17`
+> - **Model Version:** `v1.1.0` (Calibration Cycle `#27`)
+> - **Market Regime:** `BALANCED_NORMAL` · **Reference FX:** `1 USD = RM 4.15`
 
 ---
 
@@ -70,6 +70,10 @@ The engine evaluates market returns, volatility, drawdowns, and fee drag across 
 - **Learned User Comfort Bias:** `0`
 
 ### Latest Calibration Changelog
+- **Cycle #27** (2026-12-24T07:09:56.173Z · `cli-auto-calibrate` · Source: `live-yahoo-finance (9 ETFs)` · Regime: `BALANCED_NORMAL` · Score: **84.6/100**)
+  - Balanced market regime confirmed (avg equity vol 15.7%, cash yield 3.49%): fine-tuned adaptive weights within optimal steady-state band.
+  - Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 84.6/100).
+
 - **Cycle #26** (2026-12-23T06:56:57.150Z · `cli-auto-calibrate` · Source: `live-yahoo-finance (9 ETFs)` · Regime: `BALANCED_NORMAL` · Score: **84.1/100**)
   - Balanced market regime confirmed (avg equity vol 15.8%, cash yield 3.49%): fine-tuned adaptive weights within optimal steady-state band.
   - Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 84.1/100).
@@ -86,31 +90,27 @@ The engine evaluates market returns, volatility, drawdowns, and fee drag across 
   - Balanced market regime confirmed (avg equity vol 16.2%, cash yield 3.47%): fine-tuned adaptive weights within optimal steady-state band.
   - Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 82.5/100).
 
-- **Cycle #22** (2026-12-17T06:57:28.950Z · `cli-auto-calibrate` · Source: `live-yahoo-finance (9 ETFs)` · Regime: `BALANCED_NORMAL` · Score: **82.1/100**)
-  - Balanced market regime confirmed (avg equity vol 16.3%, cash yield 3.47%): fine-tuned adaptive weights within optimal steady-state band.
-  - Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 82.1/100).
-
 ---
 
 ## 4. Complete Fund Universe (Ranked by Current Model Score)
 
 | Ticker | Fund Name | Platform | Shariah | Fee | Est. Return | Max Dip | Model Score |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `SGOV` | iShares 0-3 Month Treasury Bond ETF | US ETF (USD) | No | 0.09% | 3.26% | -0.1% | **87.8** |
+| `SGOV` | iShares 0-3 Month Treasury Bond ETF | US ETF (USD) | No | 0.09% | 3.28% | -0.1% | **88** |
 | `VERSA-CASH` | Versa Cash | Versa (MYR) | No | 0.30% | 3.65% | -0.1% | **87.3** |
 | `VERSA-CASH-I` | Versa Cash-i | Versa (MYR) | Yes | 0.30% | 3.55% | -0.1% | **86.3** |
-| `SCHD` | Schwab U.S. Dividend Equity ETF | US ETF (USD) | No | 0.06% | 17.71% | -18.5% | **84.4** |
+| `SCHD` | Schwab U.S. Dividend Equity ETF | US ETF (USD) | No | 0.06% | 17.98% | -18.5% | **84.4** |
 | `VERSA-SGD` | Versa SGD | Versa (MYR) | No | 0.45% | 4.10% | -4.2% | **78** |
-| `VTI` | Vanguard Total Stock Market ETF | US ETF (USD) | No | 0.03% | 5.19% | -25.4% | **68.7** |
-| `VOO` | Vanguard S&P 500 ETF | US ETF (USD) | No | 0.03% | 4.97% | -24.5% | **68.2** |
+| `VTI` | Vanguard Total Stock Market ETF | US ETF (USD) | No | 0.03% | 5.55% | -25.4% | **69.3** |
+| `VOO` | Vanguard S&P 500 ETF | US ETF (USD) | No | 0.03% | 5.34% | -24.5% | **68.8** |
 | `VERSA-MOD` | Versa Invest Moderate | Versa (MYR) | No | 1.05% | 5.90% | -11.5% | **66.8** |
-| `VT` | Vanguard Total World Stock ETF | US ETF (USD) | No | 0.06% | 2.75% | -25.1% | **65.4** |
+| `VT` | Vanguard Total World Stock ETF | US ETF (USD) | No | 0.06% | 2.93% | -25.1% | **65.7** |
 | `VERSA-GOLD` | Versa Gold | Versa (MYR) | Yes | 0.65% | 7.40% | -16.5% | **63** |
-| `SPSK` | SP Funds Dow Jones Global Sukuk ETF | US ETF (USD) | Yes | 0.55% | -1.39% | -9.8% | **59.2** |
-| `QQQM` | Invesco NASDAQ 100 ETF | US ETF (USD) | No | 0.15% | 6.35% | -32.6% | **58.6** |
-| `SPUS` | SP Funds S&P 500 Sharia Industry Exclusions ETF | US ETF (USD) | Yes | 0.45% | 4.96% | -26.2% | **57.8** |
+| `SPSK` | SP Funds Dow Jones Global Sukuk ETF | US ETF (USD) | Yes | 0.55% | -1.42% | -9.8% | **59.2** |
+| `QQQM` | Invesco NASDAQ 100 ETF | US ETF (USD) | No | 0.15% | 6.82% | -32.6% | **59** |
+| `SPUS` | SP Funds S&P 500 Sharia Industry Exclusions ETF | US ETF (USD) | Yes | 0.45% | 5.31% | -26.2% | **58.2** |
+| `HLAL` | Wahed FTSE USA Shariah ETF | US ETF (USD) | Yes | 0.50% | 5.14% | -25.0% | **57.6** |
 | `VERSA-GROWTH` | Versa Invest Growth | Versa (MYR) | No | 1.20% | 8.30% | -19.8% | **57.4** |
-| `HLAL` | Wahed FTSE USA Shariah ETF | US ETF (USD) | Yes | 0.50% | 4.76% | -25.0% | **57.2** |
 | `VERSA-GLOBAL-I` | Versa Global-i | Versa (MYR) | Yes | 1.20% | 8.50% | -19.2% | **55.7** |
 | `VERSA-GROWTH-I` | Versa Growth-i | Versa (MYR) | Yes | 1.25% | 8.10% | -20.4% | **53.9** |
 | `VERSA-REITS` | Versa REITs | Versa (MYR) | No | 1.35% | 5.70% | -22.0% | **49.1** |
