@@ -1,29 +1,6 @@
 {
   "runs": [
     {
-      "id": "cal-001",
-      "cycle": 1,
-      "timestamp": "2026-11-21T08:00:00.000Z",
-      "trigger": "initial-baseline",
-      "dataSource": "verified-baseline-dataset",
-      "marketRegime": "BALANCED_NORMAL",
-      "fxUsdMyr": 4.42,
-      "portfolioEfficiencyScore": 88.4,
-      "laymanComfortCompliancePct": 100,
-      "weightSnapshot": {
-        "feeEfficiency": 0.28,
-        "riskAdjustedReturn": 0.27,
-        "drawdownProtection": 0.22,
-        "diversificationBreadth": 0.14,
-        "yieldCarry": 0.09
-      },
-      "changesPlainEnglish": [
-        "Initialized scoring weights balancing low ETF fees (28%), risk-adjusted return efficiency (27%), and temporary drop protection (22%).",
-        "Set high-growth tilt ceiling (QQQM / HLAL) to 20% so layman portfolios avoid excessive tech-concentration swings.",
-        "Verified 100% of recommended Versa + US ETF sleeves stay within each layman profile's stated temporary dip comfort threshold."
-      ]
-    },
-    {
       "id": "cal-002",
       "cycle": 2,
       "timestamp": "2026-11-21T07:54:26.294Z",
@@ -659,6 +636,28 @@
       "changesPlainEnglish": [
         "Balanced market regime confirmed (avg equity vol 15.8%, cash yield 3.51%): fine-tuned adaptive weights within optimal steady-state band.",
         "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 86.1/100)."
+      ]
+    },
+    {
+      "id": "cal-031",
+      "cycle": 31,
+      "timestamp": "2026-12-30T07:43:21.557Z",
+      "trigger": "cli-auto-calibrate",
+      "dataSource": "live-yahoo-finance (9 ETFs)",
+      "marketRegime": "BALANCED_NORMAL",
+      "fxUsdMyr": 4.16,
+      "portfolioEfficiencyScore": 86.4,
+      "laymanComfortCompliancePct": 100,
+      "weightSnapshot": {
+        "feeEfficiency": 0.31,
+        "riskAdjustedReturn": 0.27,
+        "drawdownProtection": 0.22,
+        "diversificationBreadth": 0.14,
+        "yieldCarry": 0.06
+      },
+      "changesPlainEnglish": [
+        "Balanced market regime confirmed (avg equity vol 15.7%, cash yield 3.51%): fine-tuned adaptive weights within optimal steady-state band.",
+        "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 86.4/100)."
       ]
     }
   ]
