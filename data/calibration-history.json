@@ -1,28 +1,6 @@
 {
   "runs": [
     {
-      "id": "cal-002",
-      "cycle": 2,
-      "timestamp": "2026-11-21T07:54:26.294Z",
-      "trigger": "cli-auto-calibrate",
-      "dataSource": "verified-baseline-dataset",
-      "marketRegime": "HIGH_RATE_DEFENSIVE",
-      "fxUsdMyr": 4.42,
-      "portfolioEfficiencyScore": 92.8,
-      "laymanComfortCompliancePct": 100,
-      "weightSnapshot": {
-        "feeEfficiency": 0.29,
-        "riskAdjustedReturn": 0.27,
-        "drawdownProtection": 0.22,
-        "diversificationBreadth": 0.14,
-        "yieldCarry": 0.08
-      },
-      "changesPlainEnglish": [
-        "Fee spread check (Versa equity avg 1.12% vs US ETFs avg 0.21%): reinforced Fee Efficiency weight so multi-year plans minimize fee drag.",
-        "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 92.8/100)."
-      ]
-    },
-    {
       "id": "cal-003",
       "cycle": 3,
       "timestamp": "2026-11-21T13:28:53.038Z",
@@ -657,6 +635,28 @@
       },
       "changesPlainEnglish": [
         "Balanced market regime confirmed (avg equity vol 15.7%, cash yield 3.51%): fine-tuned adaptive weights within optimal steady-state band.",
+        "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 86.4/100)."
+      ]
+    },
+    {
+      "id": "cal-032",
+      "cycle": 32,
+      "timestamp": "2026-12-31T07:46:01.533Z",
+      "trigger": "cli-auto-calibrate",
+      "dataSource": "live-yahoo-finance (9 ETFs)",
+      "marketRegime": "BALANCED_NORMAL",
+      "fxUsdMyr": 4.18,
+      "portfolioEfficiencyScore": 86.4,
+      "laymanComfortCompliancePct": 100,
+      "weightSnapshot": {
+        "feeEfficiency": 0.31,
+        "riskAdjustedReturn": 0.27,
+        "drawdownProtection": 0.22,
+        "diversificationBreadth": 0.14,
+        "yieldCarry": 0.06
+      },
+      "changesPlainEnglish": [
+        "Balanced market regime confirmed (avg equity vol 15.8%, cash yield 3.52%): fine-tuned adaptive weights within optimal steady-state band.",
         "Post-calibration audit: 100% layman comfort compliance across all 4 investor archetypes (Portfolio Efficiency Score: 86.4/100)."
       ]
     }
